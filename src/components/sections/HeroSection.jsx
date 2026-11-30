@@ -98,7 +98,7 @@ export default function HeroSection() {
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
             <a className="btn-primary" href={authUrl}>
-              Получить ключ
+              Создать аккаунт и получить 7 дней бесплатно
             </a>
             <a className="btn-outline" href={authUrl}>
               Попробовать

@@ -9,9 +9,3 @@ export const ROUTES = {
   PRIVACY: '/privacy',
   TERMS: '/terms',
 };
-
-export const DOWNLOADS = {
-  ios: 'https://apps.apple.com/us/app/happ-proxy-utility/id6504287215',
-  android: 'https://play.google.com/store/apps/details?id=com.happproxy',
-  desktop: 'https://www.happ.su/main',
-};

@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { SITE_URL_HOME } from '@utils/siteUrl';
 import Header from '@components/navigation/Header';
 import Footer from '@components/navigation/Footer';
+import MobileRegisterBar from '@components/navigation/MobileRegisterBar';
 import HeroSection from '@components/sections/HeroSection';
 
 const Ticker = lazy(() => import('@components/sections/Ticker'));
@@ -14,7 +15,7 @@ const CtaSection = lazy(() => import('@components/sections/CtaSection'));
 
 export default function HomePage() {
   return (
-    <div style={{ width: '100%', fontFamily: 'Manrope,-apple-system,sans-serif', color: '#0F0F0F' }}>
+    <div className="home-page" style={{ width: '100%', fontFamily: 'Manrope,-apple-system,sans-serif', color: '#0F0F0F' }}>
       <Helmet>
         <title>Happ — Официальный сайт, триальный доступ 7 дней</title>
         <meta
@@ -40,6 +41,7 @@ export default function HomePage() {
         <CtaSection />
       </Suspense>
       <Footer />
+      <MobileRegisterBar />
     </div>
   );
 }

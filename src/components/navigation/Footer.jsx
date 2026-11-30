@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
 import { useTrackedLinks } from '@/hooks/useTrackedLinks';
-import { DOWNLOADS, ROUTES } from '@utils/constants';
+import { ROUTES } from '@utils/constants';
 
 export default function Footer() {
-  const { supportUrl } = useTrackedLinks();
+  const { authUrl, supportUrl } = useTrackedLinks();
 
   return (
     <footer style={{ background: '#0B0D12', padding: '52px clamp(20px,4vw,56px) 28px' }}>
@@ -57,22 +57,17 @@ export default function Footer() {
                 marginBottom: 14,
               }}
             >
-              Скачать Happ
+              Аккаунт
             </h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: 9 }}>
               <li>
-                <a className="ftr-link" href={DOWNLOADS.ios} target="_blank" rel="noopener noreferrer">
-                  App Store (iOS)
+                <a className="ftr-link" href={authUrl}>
+                  Войти
                 </a>
               </li>
               <li>
-                <a className="ftr-link" href={DOWNLOADS.android} target="_blank" rel="noopener noreferrer">
-                  Google Play (Android)
-                </a>
-              </li>
-              <li>
-                <a className="ftr-link" href={DOWNLOADS.desktop} target="_blank" rel="noopener noreferrer">
-                  Windows / macOS
+                <a className="ftr-link" href={authUrl}>
+                  Создать аккаунт
                 </a>
               </li>
             </ul>
